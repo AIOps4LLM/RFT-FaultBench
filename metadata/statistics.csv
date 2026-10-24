@@ -1,0 +1,16 @@
+framework,task,normal,injected,runs,train_steps,trajectories,compound
+agentevolver,arithmetic,10,160,170,3400,108800,0
+agentevolver,code_generation,10,160,170,3400,108800,0
+agentevolver,gsm8k,10,160,170,6800,217600,0
+agentevolver,instruction_following,10,160,170,3400,108800,0
+agentevolver,tool_calling,5,67,72,1440,46080,0
+openrlhf,arithmetic,96,359,455,13020,730880,0
+openrlhf,code_generation,21,109,130,5200,164480,10
+openrlhf,gsm8k,100,81,181,7240,231680,0
+openrlhf,instruction_following,5,80,85,1700,54400,0
+openrlhf,tool_calling,22,106,128,5120,161920,45
+trl,arithmetic,10,160,170,3400,108800,0
+trl,code_generation,10,160,170,3400,108800,0
+trl,gsm8k,10,160,170,6800,217600,0
+trl,instruction_following,10,160,170,3400,108800,0
+trl,tool_calling,10,209,219,4380,140160,0

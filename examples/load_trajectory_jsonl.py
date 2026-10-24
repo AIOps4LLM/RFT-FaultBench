@@ -1,9 +1,10 @@
+"""Example: stream trajectories without reading supplementary/probe records."""
+import sys
 from pathlib import Path
-import json
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+from load_dataset import load_registry, iter_trajectories
 
-path = Path("runs/te2_easy_fault")
-traj_files = list(path.rglob("*trajectory*.jsonl"))
-print(f"Found {len(traj_files)} trajectory files")
-if traj_files:
-    rows = [json.loads(line) for line in traj_files[0].read_text().splitlines() if line.strip()]
-    print(rows[0].keys())
+run = next(r for r in load_registry() if r['framework'] == 'agentevolver')
+first = next(iter_trajectories(run))
+print(run['run_id'], 'expected training trajectories:', run['trajectories'])
+print('First record keys:', sorted(first))

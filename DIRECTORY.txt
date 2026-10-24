@@ -1,0 +1,25 @@
+RFT-FaultBench revised evaluation release
+
+2630 runs = 339 normal + 2291 injected
+72100 train-step records; 2617600 training trajectories
+
+Framework / task: normal, injected, steps, trajectories
+agentevolver/arithmetic: 10, 160, 3400, 108800
+agentevolver/code_generation: 10, 160, 3400, 108800
+agentevolver/gsm8k: 10, 160, 6800, 217600
+agentevolver/instruction_following: 10, 160, 3400, 108800
+agentevolver/tool_calling: 5, 67, 1440, 46080
+openrlhf/arithmetic: 96, 359, 13020, 730880
+openrlhf/code_generation: 21, 109, 5200, 164480
+openrlhf/gsm8k: 100, 81, 7240, 231680
+openrlhf/instruction_following: 5, 80, 1700, 54400
+openrlhf/tool_calling: 22, 106, 5120, 161920
+trl/arithmetic: 10, 160, 3400, 108800
+trl/code_generation: 10, 160, 3400, 108800
+trl/gsm8k: 10, 160, 6800, 217600
+trl/instruction_following: 10, 160, 3400, 108800
+trl/tool_calling: 10, 209, 4380, 140160
+
+See metadata/registry.json for canonical labels, seeds and file lists.
+See metadata/splits/ for the frozen evaluation partitions and fitting support.
+Archived/excluded runs are not part of this release. Original workspace data are preserved.

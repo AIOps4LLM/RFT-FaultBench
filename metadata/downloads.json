@@ -1,0 +1,20 @@
+{
+  "host": "Zenodo",
+  "previous_record": "https://zenodo.org/records/20044882",
+  "concept_doi": "10.5281/zenodo.20044881",
+  "version": "2.0.0",
+  "doi": "10.5281/zenodo.23612747",
+  "record_url": "https://zenodo.org/records/23612747",
+  "published": true,
+  "extract_at": "parent of desired RFT-FaultBench directory",
+  "assets": [
+    {
+      "file": "RFT-FaultBench-full.tar.gz",
+      "bytes": 429344154,
+      "sha256": "8a7261feda24596dd8e9c0908e8a1c2fc79a6e3f55d2a39f106cc570b838ab25",
+      "files": 62196,
+      "runs": 2630,
+      "url": "https://zenodo.org/records/23612747/files/RFT-FaultBench-full.tar.gz?download=1"
+    }
+  ]
+}

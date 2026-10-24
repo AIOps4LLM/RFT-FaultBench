@@ -1,0 +1,164 @@
+{
+  "totals": {
+    "normal": 339,
+    "injected": 2291,
+    "runs": 2630,
+    "train_steps": 72100,
+    "trajectories": 2617600,
+    "compound": 55
+  },
+  "by_framework_task": [
+    {
+      "framework": "agentevolver",
+      "task": "arithmetic",
+      "normal": 10,
+      "injected": 160,
+      "runs": 170,
+      "train_steps": 3400,
+      "trajectories": 108800,
+      "compound": 0
+    },
+    {
+      "framework": "agentevolver",
+      "task": "code_generation",
+      "normal": 10,
+      "injected": 160,
+      "runs": 170,
+      "train_steps": 3400,
+      "trajectories": 108800,
+      "compound": 0
+    },
+    {
+      "framework": "agentevolver",
+      "task": "gsm8k",
+      "normal": 10,
+      "injected": 160,
+      "runs": 170,
+      "train_steps": 6800,
+      "trajectories": 217600,
+      "compound": 0
+    },
+    {
+      "framework": "agentevolver",
+      "task": "instruction_following",
+      "normal": 10,
+      "injected": 160,
+      "runs": 170,
+      "train_steps": 3400,
+      "trajectories": 108800,
+      "compound": 0
+    },
+    {
+      "framework": "agentevolver",
+      "task": "tool_calling",
+      "normal": 5,
+      "injected": 67,
+      "runs": 72,
+      "train_steps": 1440,
+      "trajectories": 46080,
+      "compound": 0
+    },
+    {
+      "framework": "openrlhf",
+      "task": "arithmetic",
+      "normal": 96,
+      "injected": 359,
+      "runs": 455,
+      "train_steps": 13020,
+      "trajectories": 730880,
+      "compound": 0
+    },
+    {
+      "framework": "openrlhf",
+      "task": "code_generation",
+      "normal": 21,
+      "injected": 109,
+      "runs": 130,
+      "train_steps": 5200,
+      "trajectories": 164480,
+      "compound": 10
+    },
+    {
+      "framework": "openrlhf",
+      "task": "gsm8k",
+      "normal": 100,
+      "injected": 81,
+      "runs": 181,
+      "train_steps": 7240,
+      "trajectories": 231680,
+      "compound": 0
+    },
+    {
+      "framework": "openrlhf",
+      "task": "instruction_following",
+      "normal": 5,
+      "injected": 80,
+      "runs": 85,
+      "train_steps": 1700,
+      "trajectories": 54400,
+      "compound": 0
+    },
+    {
+      "framework": "openrlhf",
+      "task": "tool_calling",
+      "normal": 22,
+      "injected": 106,
+      "runs": 128,
+      "train_steps": 5120,
+      "trajectories": 161920,
+      "compound": 45
+    },
+    {
+      "framework": "trl",
+      "task": "arithmetic",
+      "normal": 10,
+      "injected": 160,
+      "runs": 170,
+      "train_steps": 3400,
+      "trajectories": 108800,
+      "compound": 0
+    },
+    {
+      "framework": "trl",
+      "task": "code_generation",
+      "normal": 10,
+      "injected": 160,
+      "runs": 170,
+      "train_steps": 3400,
+      "trajectories": 108800,
+      "compound": 0
+    },
+    {
+      "framework": "trl",
+      "task": "gsm8k",
+      "normal": 10,
+      "injected": 160,
+      "runs": 170,
+      "train_steps": 6800,
+      "trajectories": 217600,
+      "compound": 0
+    },
+    {
+      "framework": "trl",
+      "task": "instruction_following",
+      "normal": 10,
+      "injected": 160,
+      "runs": 170,
+      "train_steps": 3400,
+      "trajectories": 108800,
+      "compound": 0
+    },
+    {
+      "framework": "trl",
+      "task": "tool_calling",
+      "normal": 10,
+      "injected": 209,
+      "runs": 219,
+      "train_steps": 4380,
+      "trajectories": 140160,
+      "compound": 0
+    }
+  ],
+  "raw_payload_bytes": 5161080206,
+  "files": 62154
+}

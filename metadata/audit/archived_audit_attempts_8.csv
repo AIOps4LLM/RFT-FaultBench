@@ -1,0 +1,9 @@
+run_id,accepted,error,later_same_run_id_retained
+ae5_toolcalling_credit_sign_flip_p75_s202_o11,False,JSONDecodeError('Unterminated string starting at: line 1 column 504 (char 503)'),False
+ae5_toolcalling_credit_sign_flip_p75_s404,False,AssertionError('environment protocol errors in training log'),True
+ae5_toolcalling_credit_sign_flip_p75_s505_o11,False,AssertionError('environment protocol errors in training log'),True
+ae5_toolcalling_normal_s303,False,AssertionError('environment protocol errors in training log'),True
+ae5_toolcalling_reward_bias_p25_s505_o11,False,AssertionError('environment protocol errors in training log'),True
+ae5_toolcalling_reward_bias_p75_s404,False,AssertionError('environment protocol errors in training log'),True
+ae5_toolcalling_reward_dropout_p75_s202_o11,False,AssertionError('environment protocol errors in training log'),True
+math1_Arithmetic_reward_dropout_p75_o6_s601,False,AssertionError(),True

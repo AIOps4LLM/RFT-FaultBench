@@ -1,0 +1,12 @@
+{
+  "evaluation_snapshot": "snapshot_20261012",
+  "publication_prepared": "2026-10-24",
+  "source_files": {
+    "method_research/full_rerun_20261012/benchmark_v3/experiments/snapshot_20261012/rows.json": "c00b185e3ed5a23c43eff1ea05f52e4e8a27dc9456b932f3d57fe7f74b3f475f",
+    "method_research/full_rerun_20261012/benchmark_v3/experiments/snapshot_20261012/audit.json": "cd7afa91825904241551f18709b9151ebea58099cb601ca58db0a9d21e87db57",
+    "method_research/full_rerun_20261012/validated_prf_20261019/protocol.json": "f517458abaf81bc8c9b1ae5501b91a074d5853f53b1fea6acf5125b40b70b54d"
+  },
+  "telemetry_policy": "Selected telemetry is copied byte for byte. Alternate AgentEvolver task_*/traj_* views are omitted to avoid duplication. Ancillary JSON is reformatted and local paths/credential fields are removed. Canonical labels and seeds come from the frozen evaluation snapshot; historical audit/configuration labels are provenance, not evaluation labels.",
+  "source_checkout_commit": "f57ec04",
+  "no_new_experiments": true
+}

@@ -1,7 +1,10 @@
+"""Example: stream the first TRL run's original step telemetry."""
+import sys
 from pathlib import Path
-import json
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+from load_dataset import load_registry, iter_steps
 
-path = Path("sample_runs/normal/normal_reference_run/exports/openrlhf_train_train_step.jsonl")
-rows = [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
-print(f"Loaded {len(rows)} train-step records")
-print(rows[0].keys())
+run = next(r for r in load_registry() if r['framework'] == 'trl')
+steps = list(iter_steps(run))
+print(run['run_id'], 'steps:', len(steps))
+print('First record keys:', sorted(steps[0]))

@@ -1,0 +1,2127 @@
+[
+  {
+    "run_id": "openrlhf_merged_290::tool_fault_qwen3b_pg1_s202",
+    "representative": "openrlhf_merged_290::tool_fault_llama1b_pg1_s101",
+    "seed": "202"
+  },
+  {
+    "run_id": "openrlhf_merged_290::tool_fault_qwen3b_pg3s_s202",
+    "representative": "openrlhf_merged_290::tool_fault_llama1b_pg3s_s101",
+    "seed": "202"
+  },
+  {
+    "run_id": "openrlhf_replenishment::fault_gsm8k_a_llama3.2-1b_pg1_empty_response_s509",
+    "representative": "openrlhf_replenishment::fault_gsm8k_a_llama3.2-1b_pg1_empty_response_s503",
+    "seed": "509"
+  },
+  {
+    "run_id": "openrlhf_replenishment::fault_gsm8k_a_llama3.2-1b_pg1_empty_response_s521",
+    "representative": "openrlhf_replenishment::fault_gsm8k_a_llama3.2-1b_pg1_empty_response_s503",
+    "seed": "521"
+  },
+  {
+    "run_id": "openrlhf_replenishment::fault_gsm8k_a_llama3.2-1b_pg1_empty_response_s527",
+    "representative": "openrlhf_replenishment::fault_gsm8k_a_llama3.2-1b_pg1_empty_response_s503",
+    "seed": "527"
+  },
+  {
+    "run_id": "openrlhf_replenishment::fault_gsm8k_a_llama3.2-1b_pg1_empty_response_s541",
+    "representative": "openrlhf_replenishment::fault_gsm8k_a_llama3.2-1b_pg1_empty_response_s503",
+    "seed": "541"
+  },
+  {
+    "run_id": "openrlhf_replenishment::fault_gsm8k_a_qwen2.5-3b_pg1_empty_response_s503",
+    "representative": "openrlhf_replenishment::fault_gsm8k_a_llama3.2-1b_pg1_empty_response_s503",
+    "seed": "503"
+  },
+  {
+    "run_id": "openrlhf_replenishment::fault_gsm8k_a_qwen2.5-3b_pg1_empty_response_s509",
+    "representative": "openrlhf_replenishment::fault_gsm8k_a_llama3.2-1b_pg1_empty_response_s503",
+    "seed": "509"
+  },
+  {
+    "run_id": "openrlhf_replenishment::fault_gsm8k_a_qwen2.5-3b_pg1_empty_response_s521",
+    "representative": "openrlhf_replenishment::fault_gsm8k_a_llama3.2-1b_pg1_empty_response_s503",
+    "seed": "521"
+  },
+  {
+    "run_id": "openrlhf_replenishment::fault_gsm8k_a_qwen2.5-3b_pg1_empty_response_s527",
+    "representative": "openrlhf_replenishment::fault_gsm8k_a_llama3.2-1b_pg1_empty_response_s503",
+    "seed": "527"
+  },
+  {
+    "run_id": "openrlhf_replenishment::fault_gsm8k_a_qwen2.5-3b_pg1_empty_response_s541",
+    "representative": "openrlhf_replenishment::fault_gsm8k_a_llama3.2-1b_pg1_empty_response_s503",
+    "seed": "541"
+  },
+  {
+    "run_id": "openrlhf_replenishment::fault_gsm8k_b_llama3.2-1b_pg1_empty_response_s503",
+    "representative": "openrlhf_replenishment::fault_gsm8k_a_llama3.2-1b_pg1_empty_response_s503",
+    "seed": "503"
+  },
+  {
+    "run_id": "openrlhf_replenishment::fault_gsm8k_b_llama3.2-1b_pg1_empty_response_s509",
+    "representative": "openrlhf_replenishment::fault_gsm8k_a_llama3.2-1b_pg1_empty_response_s503",
+    "seed": "509"
+  },
+  {
+    "run_id": "openrlhf_replenishment::fault_gsm8k_b_llama3.2-1b_pg1_empty_response_s521",
+    "representative": "openrlhf_replenishment::fault_gsm8k_a_llama3.2-1b_pg1_empty_response_s503",
+    "seed": "521"
+  },
+  {
+    "run_id": "openrlhf_replenishment::fault_gsm8k_b_llama3.2-1b_pg1_empty_response_s527",
+    "representative": "openrlhf_replenishment::fault_gsm8k_a_llama3.2-1b_pg1_empty_response_s503",
+    "seed": "527"
+  },
+  {
+    "run_id": "openrlhf_replenishment::fault_gsm8k_b_llama3.2-1b_pg1_empty_response_s541",
+    "representative": "openrlhf_replenishment::fault_gsm8k_a_llama3.2-1b_pg1_empty_response_s503",
+    "seed": "541"
+  },
+  {
+    "run_id": "openrlhf_replenishment::fault_gsm8k_b_qwen2.5-3b_pg1_empty_response_s503",
+    "representative": "openrlhf_replenishment::fault_gsm8k_a_llama3.2-1b_pg1_empty_response_s503",
+    "seed": "503"
+  },
+  {
+    "run_id": "openrlhf_replenishment::fault_gsm8k_b_qwen2.5-3b_pg1_empty_response_s509",
+    "representative": "openrlhf_replenishment::fault_gsm8k_a_llama3.2-1b_pg1_empty_response_s503",
+    "seed": "509"
+  },
+  {
+    "run_id": "openrlhf_replenishment::fault_gsm8k_b_qwen2.5-3b_pg1_empty_response_s521",
+    "representative": "openrlhf_replenishment::fault_gsm8k_a_llama3.2-1b_pg1_empty_response_s503",
+    "seed": "521"
+  },
+  {
+    "run_id": "openrlhf_replenishment::fault_gsm8k_b_qwen2.5-3b_pg1_empty_response_s527",
+    "representative": "openrlhf_replenishment::fault_gsm8k_a_llama3.2-1b_pg1_empty_response_s503",
+    "seed": "527"
+  },
+  {
+    "run_id": "openrlhf_replenishment::fault_gsm8k_b_qwen2.5-3b_pg1_empty_response_s541",
+    "representative": "openrlhf_replenishment::fault_gsm8k_a_llama3.2-1b_pg1_empty_response_s503",
+    "seed": "541"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_hard_005",
+    "representative": "rft_faultbench_release::ca1_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_hard_006",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_hard_007",
+    "representative": "rft_faultbench_release::ca1_hard_003",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_hard_008",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_hard_009",
+    "representative": "rft_faultbench_release::ca1_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_hard_010",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_hard_011",
+    "representative": "rft_faultbench_release::ca1_hard_003",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_hard_012",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_hard_013",
+    "representative": "rft_faultbench_release::ca1_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_hard_014",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_hard_015",
+    "representative": "rft_faultbench_release::ca1_hard_003",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_hard_016",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_hard_017",
+    "representative": "rft_faultbench_release::ca1_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_hard_018",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_hard_019",
+    "representative": "rft_faultbench_release::ca1_hard_003",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_hard_020",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_hard_021",
+    "representative": "rft_faultbench_release::ca1_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_hard_022",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_hard_023",
+    "representative": "rft_faultbench_release::ca1_hard_003",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_hard_024",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_hard_025",
+    "representative": "rft_faultbench_release::ca1_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_hard_026",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_hard_027",
+    "representative": "rft_faultbench_release::ca1_hard_003",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_hard_028",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_pos_002",
+    "representative": "rft_faultbench_release::ca1_pos_001",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_pos_003",
+    "representative": "rft_faultbench_release::ca1_pos_001",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_pos_004",
+    "representative": "rft_faultbench_release::ca1_pos_001",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_pos_005",
+    "representative": "rft_faultbench_release::ca1_pos_001",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_pos_007",
+    "representative": "rft_faultbench_release::ca1_pos_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_pos_008",
+    "representative": "rft_faultbench_release::ca1_pos_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_pos_009",
+    "representative": "rft_faultbench_release::ca1_pos_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_pos_010",
+    "representative": "rft_faultbench_release::ca1_pos_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_pos_012",
+    "representative": "rft_faultbench_release::ca1_pos_011",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_pos_013",
+    "representative": "rft_faultbench_release::ca1_pos_011",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_pos_014",
+    "representative": "rft_faultbench_release::ca1_pos_011",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_pos_015",
+    "representative": "rft_faultbench_release::ca1_pos_011",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_pos_017",
+    "representative": "rft_faultbench_release::ca1_pos_016",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_pos_018",
+    "representative": "rft_faultbench_release::ca1_pos_016",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_pos_019",
+    "representative": "rft_faultbench_release::ca1_pos_016",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca1_pos_020",
+    "representative": "rft_faultbench_release::ca1_pos_016",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca2_hard_002",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca2_hard_004",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca2_hard_006",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca2_hard_008",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca2_hard_010",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca2_hard_012",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca2_hard_014",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca2_hard_016",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca2_hard_018",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca2_hard_020",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca2_hard_022",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca2_hard_024",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca2_hard_026",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca2_hard_028",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca3_hard_002",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca3_hard_004",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca3_hard_006",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca3_hard_008",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca3_hard_010",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca3_hard_012",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca3_hard_014",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca3_hard_016",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca3_hard_018",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca3_hard_020",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca3_hard_022",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca3_hard_024",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca3_hard_026",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::ca3_hard_028",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od1_hard_002",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od1_hard_004",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od1_hard_005",
+    "representative": "rft_faultbench_release::od1_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od1_hard_006",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od1_hard_007",
+    "representative": "rft_faultbench_release::od1_hard_003",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od1_hard_008",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od1_hard_009",
+    "representative": "rft_faultbench_release::od1_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od1_hard_010",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od1_hard_011",
+    "representative": "rft_faultbench_release::od1_hard_003",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od1_hard_012",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od1_hard_014",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od1_hard_016",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od1_hard_017",
+    "representative": "rft_faultbench_release::od1_hard_013",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od1_hard_018",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od1_hard_019",
+    "representative": "rft_faultbench_release::od1_hard_015",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od1_hard_020",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od1_hard_022",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od1_hard_024",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od1_hard_025",
+    "representative": "rft_faultbench_release::od1_hard_021",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od1_hard_026",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od1_hard_027",
+    "representative": "rft_faultbench_release::od1_hard_023",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od1_hard_028",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od2_hard_002",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od2_hard_004",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od2_hard_005",
+    "representative": "rft_faultbench_release::od2_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od2_hard_006",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od2_hard_007",
+    "representative": "rft_faultbench_release::od2_hard_003",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od2_hard_008",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od2_hard_014",
+    "representative": "rft_faultbench_release::od2_hard_010",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od2_hard_016",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od2_hard_018",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od2_hard_020",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od2_hard_022",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od2_hard_024",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od2_hard_025",
+    "representative": "rft_faultbench_release::od2_hard_021",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od2_hard_026",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od2_hard_027",
+    "representative": "rft_faultbench_release::od2_hard_023",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od2_hard_028",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od2_pos_007",
+    "representative": "rft_faultbench_release::od2_hard_013",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od2_pos_017",
+    "representative": "rft_faultbench_release::od2_hard_015",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_hard_002",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_hard_004",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_hard_005",
+    "representative": "rft_faultbench_release::od3_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_hard_006",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_hard_007",
+    "representative": "rft_faultbench_release::od3_hard_003",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_hard_008",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_hard_009",
+    "representative": "rft_faultbench_release::od3_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_hard_010",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_hard_012",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_hard_014",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_hard_016",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_hard_018",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_hard_020",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_hard_021",
+    "representative": "rft_faultbench_release::od3_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_hard_022",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_hard_023",
+    "representative": "rft_faultbench_release::od3_hard_003",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_hard_024",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_hard_025",
+    "representative": "rft_faultbench_release::od3_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_hard_026",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_hard_027",
+    "representative": "rft_faultbench_release::od3_hard_003",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_hard_028",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_pos_002",
+    "representative": "rft_faultbench_release::od3_pos_001",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_pos_003",
+    "representative": "rft_faultbench_release::od3_pos_001",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_pos_004",
+    "representative": "rft_faultbench_release::od3_pos_001",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_pos_005",
+    "representative": "rft_faultbench_release::od3_pos_001",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_pos_007",
+    "representative": "rft_faultbench_release::od3_pos_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_pos_008",
+    "representative": "rft_faultbench_release::od3_pos_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_pos_009",
+    "representative": "rft_faultbench_release::od3_pos_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_pos_010",
+    "representative": "rft_faultbench_release::od3_pos_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_pos_012",
+    "representative": "rft_faultbench_release::od3_pos_011",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_pos_013",
+    "representative": "rft_faultbench_release::od3_pos_011",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_pos_014",
+    "representative": "rft_faultbench_release::od3_pos_011",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_pos_015",
+    "representative": "rft_faultbench_release::od3_pos_011",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_pos_017",
+    "representative": "rft_faultbench_release::od3_pos_016",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_pos_018",
+    "representative": "rft_faultbench_release::od3_pos_016",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_pos_019",
+    "representative": "rft_faultbench_release::od3_pos_016",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::od3_pos_020",
+    "representative": "rft_faultbench_release::od3_pos_016",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_hard_002",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_hard_003",
+    "representative": "rft_faultbench_release::pg1_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_hard_004",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_hard_005",
+    "representative": "rft_faultbench_release::pg1_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_hard_006",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_hard_007",
+    "representative": "rft_faultbench_release::pg1_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_hard_008",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_hard_009",
+    "representative": "rft_faultbench_release::pg1_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_hard_010",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_hard_011",
+    "representative": "rft_faultbench_release::pg1_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_hard_012",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_hard_014",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_hard_016",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_hard_018",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_hard_020",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_hard_022",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_hard_023",
+    "representative": "rft_faultbench_release::pg1_hard_021",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_hard_024",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_hard_026",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_hard_027",
+    "representative": "rft_faultbench_release::pg1_hard_025",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_hard_028",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_pos_004",
+    "representative": "rft_faultbench_release::pg1_pos_003",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_pos_005",
+    "representative": "rft_faultbench_release::pg1_pos_003",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_pos_006",
+    "representative": "rft_faultbench_release::pg1_pos_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_pos_007",
+    "representative": "rft_faultbench_release::pg1_pos_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_pos_008",
+    "representative": "rft_faultbench_release::pg1_pos_003",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_pos_009",
+    "representative": "rft_faultbench_release::pg1_pos_003",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_pos_010",
+    "representative": "rft_faultbench_release::pg1_pos_003",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_pos_011",
+    "representative": "rft_faultbench_release::pg1_pos_001",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_pos_012",
+    "representative": "rft_faultbench_release::pg1_pos_002",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_pos_013",
+    "representative": "rft_faultbench_release::pg1_pos_003",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_pos_014",
+    "representative": "rft_faultbench_release::pg1_pos_003",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_pos_015",
+    "representative": "rft_faultbench_release::pg1_pos_003",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_pos_016",
+    "representative": "rft_faultbench_release::pg1_pos_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_pos_017",
+    "representative": "rft_faultbench_release::pg1_pos_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_pos_018",
+    "representative": "rft_faultbench_release::pg1_pos_003",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_pos_019",
+    "representative": "rft_faultbench_release::pg1_pos_003",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg1_pos_020",
+    "representative": "rft_faultbench_release::pg1_pos_003",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_hard_002",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_hard_004",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_hard_005",
+    "representative": "rft_faultbench_release::pg2_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_hard_006",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_hard_007",
+    "representative": "rft_faultbench_release::pg2_hard_003",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_hard_008",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_hard_009",
+    "representative": "rft_faultbench_release::pg2_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_hard_010",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_hard_011",
+    "representative": "rft_faultbench_release::pg2_hard_003",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_hard_012",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_hard_014",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_hard_016",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_hard_018",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_hard_020",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_hard_022",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_hard_024",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_hard_025",
+    "representative": "rft_faultbench_release::pg2_hard_021",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_hard_026",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_hard_027",
+    "representative": "rft_faultbench_release::pg2_hard_023",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_hard_028",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_pos_002",
+    "representative": "rft_faultbench_release::pg2_pos_001",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_pos_004",
+    "representative": "rft_faultbench_release::pg2_pos_003",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_pos_007",
+    "representative": "rft_faultbench_release::pg2_pos_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_pos_009",
+    "representative": "rft_faultbench_release::pg2_pos_008",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_pos_010",
+    "representative": "rft_faultbench_release::pg2_pos_008",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_pos_012",
+    "representative": "rft_faultbench_release::pg2_pos_011",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_pos_013",
+    "representative": "rft_faultbench_release::pg2_pos_011",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_pos_014",
+    "representative": "rft_faultbench_release::pg2_pos_011",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_pos_015",
+    "representative": "rft_faultbench_release::pg2_pos_011",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_pos_017",
+    "representative": "rft_faultbench_release::pg2_pos_016",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_pos_019",
+    "representative": "rft_faultbench_release::pg2_pos_018",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg2_pos_020",
+    "representative": "rft_faultbench_release::pg2_pos_018",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_hard_002",
+    "representative": "rft_faultbench_release::od2_hard_010",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_hard_004",
+    "representative": "rft_faultbench_release::od2_hard_012",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_hard_005",
+    "representative": "rft_faultbench_release::pg3l_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_hard_006",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_hard_008",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_hard_010",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_hard_011",
+    "representative": "rft_faultbench_release::pg3l_hard_007",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_hard_012",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_hard_013",
+    "representative": "rft_faultbench_release::pg3l_hard_009",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_hard_014",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_hard_015",
+    "representative": "rft_faultbench_release::pg3l_hard_007",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_hard_016",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_hard_017",
+    "representative": "rft_faultbench_release::pg3l_hard_009",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_hard_018",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_hard_019",
+    "representative": "rft_faultbench_release::pg3l_hard_007",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_hard_020",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_hard_021",
+    "representative": "rft_faultbench_release::pg3l_hard_009",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_hard_022",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_hard_023",
+    "representative": "rft_faultbench_release::pg3l_hard_007",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_hard_024",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_hard_025",
+    "representative": "rft_faultbench_release::pg3l_hard_009",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_hard_026",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_hard_027",
+    "representative": "rft_faultbench_release::pg3l_hard_007",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_hard_028",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_pos_002",
+    "representative": "rft_faultbench_release::pg3l_pos_001",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_pos_003",
+    "representative": "rft_faultbench_release::pg3l_pos_001",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_pos_004",
+    "representative": "rft_faultbench_release::pg3l_pos_001",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_pos_005",
+    "representative": "rft_faultbench_release::pg3l_pos_001",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_pos_007",
+    "representative": "rft_faultbench_release::pg3l_pos_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_pos_008",
+    "representative": "rft_faultbench_release::pg3l_pos_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_pos_009",
+    "representative": "rft_faultbench_release::pg3l_pos_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_pos_010",
+    "representative": "rft_faultbench_release::pg3l_pos_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_pos_012",
+    "representative": "rft_faultbench_release::pg3l_pos_011",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_pos_013",
+    "representative": "rft_faultbench_release::pg3l_pos_011",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_pos_014",
+    "representative": "rft_faultbench_release::pg3l_pos_011",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_pos_015",
+    "representative": "rft_faultbench_release::pg3l_pos_011",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_pos_017",
+    "representative": "rft_faultbench_release::pg3l_pos_016",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_pos_019",
+    "representative": "rft_faultbench_release::pg3l_pos_016",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3l_pos_020",
+    "representative": "rft_faultbench_release::pg3l_pos_016",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_hard_002",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_hard_003",
+    "representative": "rft_faultbench_release::pg3s_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_hard_004",
+    "representative": "rft_faultbench_release::od2_hard_012",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_hard_006",
+    "representative": "rft_faultbench_release::od2_hard_010",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_hard_007",
+    "representative": "rft_faultbench_release::pg3s_hard_005",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_hard_008",
+    "representative": "rft_faultbench_release::od2_hard_012",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_hard_009",
+    "representative": "rft_faultbench_release::pg3s_hard_005",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_hard_010",
+    "representative": "rft_faultbench_release::od2_hard_010",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_hard_011",
+    "representative": "rft_faultbench_release::pg3s_hard_005",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_hard_012",
+    "representative": "rft_faultbench_release::od2_hard_012",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_hard_014",
+    "representative": "rft_faultbench_release::od2_hard_010",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_hard_016",
+    "representative": "rft_faultbench_release::od2_hard_012",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_hard_018",
+    "representative": "rft_faultbench_release::od2_hard_010",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_hard_020",
+    "representative": "rft_faultbench_release::od2_hard_012",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_hard_021",
+    "representative": "rft_faultbench_release::pg3s_hard_005",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_hard_022",
+    "representative": "rft_faultbench_release::od2_hard_010",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_hard_023",
+    "representative": "rft_faultbench_release::pg3s_hard_005",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_hard_024",
+    "representative": "rft_faultbench_release::od2_hard_012",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_hard_025",
+    "representative": "rft_faultbench_release::pg3s_hard_005",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_hard_026",
+    "representative": "rft_faultbench_release::od2_hard_010",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_hard_027",
+    "representative": "rft_faultbench_release::pg3s_hard_005",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_hard_028",
+    "representative": "rft_faultbench_release::od2_hard_012",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_pos_002",
+    "representative": "rft_faultbench_release::pg3s_pos_001",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_pos_003",
+    "representative": "rft_faultbench_release::pg3s_pos_001",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_pos_004",
+    "representative": "rft_faultbench_release::pg3s_pos_001",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_pos_006",
+    "representative": "rft_faultbench_release::pg3s_pos_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_pos_007",
+    "representative": "rft_faultbench_release::pg3s_pos_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_pos_008",
+    "representative": "rft_faultbench_release::pg3s_pos_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_pos_009",
+    "representative": "rft_faultbench_release::pg3s_pos_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_pos_011",
+    "representative": "rft_faultbench_release::pg3s_pos_001",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_pos_012",
+    "representative": "rft_faultbench_release::pg3s_pos_001",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_pos_013",
+    "representative": "rft_faultbench_release::pg3s_pos_001",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_pos_014",
+    "representative": "rft_faultbench_release::pg3s_pos_001",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_pos_015",
+    "representative": "rft_faultbench_release::pg3s_pos_010",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_pos_016",
+    "representative": "rft_faultbench_release::pg3s_pos_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_pos_017",
+    "representative": "rft_faultbench_release::pg3s_pos_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_pos_018",
+    "representative": "rft_faultbench_release::pg3s_pos_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_pos_019",
+    "representative": "rft_faultbench_release::pg3s_pos_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::pg3s_pos_020",
+    "representative": "rft_faultbench_release::pg3s_pos_010",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf1_hard_002",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf1_hard_004",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf1_hard_006",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf1_hard_008",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf1_hard_010",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf1_hard_012",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf1_hard_014",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf1_hard_016",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf1_hard_017",
+    "representative": "rft_faultbench_release::rf1_hard_013",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf1_hard_018",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf1_hard_019",
+    "representative": "rft_faultbench_release::rf1_hard_015",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf1_hard_020",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf1_hard_022",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf1_hard_024",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf1_hard_025",
+    "representative": "rft_faultbench_release::rf1_hard_021",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf1_hard_026",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf1_hard_027",
+    "representative": "rft_faultbench_release::rf1_hard_023",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf1_hard_028",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf2_hard_002",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf2_hard_004",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf2_hard_006",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf2_hard_008",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf2_hard_010",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf2_hard_012",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf2_hard_014",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf2_hard_016",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf2_hard_017",
+    "representative": "rft_faultbench_release::rf2_hard_013",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf2_hard_018",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf2_hard_019",
+    "representative": "rft_faultbench_release::rf2_hard_015",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf2_hard_020",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf2_hard_022",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf2_hard_024",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf2_hard_025",
+    "representative": "rft_faultbench_release::rf2_hard_021",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf2_hard_026",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf2_hard_027",
+    "representative": "rft_faultbench_release::rf2_hard_023",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf2_hard_028",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf3_hard_002",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf3_hard_004",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf3_hard_006",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf3_hard_008",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf3_hard_010",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf3_hard_012",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf3_hard_014",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf3_hard_016",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf3_hard_018",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf3_hard_020",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf3_hard_022",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf3_hard_024",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf3_hard_026",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::rf3_hard_028",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te1_hard_002",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te1_hard_004",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te1_hard_005",
+    "representative": "rft_faultbench_release::te1_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te1_hard_006",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te1_hard_007",
+    "representative": "rft_faultbench_release::te1_hard_003",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te1_hard_008",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te1_hard_009",
+    "representative": "rft_faultbench_release::te1_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te1_hard_010",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te1_hard_011",
+    "representative": "rft_faultbench_release::te1_hard_003",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te1_hard_012",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te1_hard_014",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te1_hard_016",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te1_hard_018",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te1_hard_020",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te1_hard_022",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te1_hard_024",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te1_hard_026",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te1_hard_028",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te2_hard_002",
+    "representative": "rft_faultbench_release::ca1_hard_002",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te2_hard_004",
+    "representative": "rft_faultbench_release::ca1_hard_004",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te2_hard_010",
+    "representative": "rft_faultbench_release::te2_hard_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te2_hard_012",
+    "representative": "rft_faultbench_release::te2_hard_008",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te2_hard_014",
+    "representative": "rft_faultbench_release::te2_hard_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te2_hard_016",
+    "representative": "rft_faultbench_release::te2_hard_008",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te2_hard_018",
+    "representative": "rft_faultbench_release::te2_hard_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te2_hard_020",
+    "representative": "rft_faultbench_release::te2_hard_008",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te2_hard_022",
+    "representative": "rft_faultbench_release::te2_hard_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te2_hard_024",
+    "representative": "rft_faultbench_release::te2_hard_008",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te2_hard_026",
+    "representative": "rft_faultbench_release::te2_hard_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te2_hard_028",
+    "representative": "rft_faultbench_release::te2_hard_008",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_hard_002",
+    "representative": "rft_faultbench_release::te2_hard_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_hard_004",
+    "representative": "rft_faultbench_release::te2_hard_008",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_hard_005",
+    "representative": "rft_faultbench_release::te3_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_hard_006",
+    "representative": "rft_faultbench_release::te2_hard_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_hard_007",
+    "representative": "rft_faultbench_release::te3_hard_003",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_hard_008",
+    "representative": "rft_faultbench_release::te2_hard_008",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_hard_009",
+    "representative": "rft_faultbench_release::te3_hard_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_hard_010",
+    "representative": "rft_faultbench_release::te2_hard_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_hard_011",
+    "representative": "rft_faultbench_release::te3_hard_003",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_hard_012",
+    "representative": "rft_faultbench_release::te2_hard_008",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_hard_014",
+    "representative": "rft_faultbench_release::te2_hard_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_hard_016",
+    "representative": "rft_faultbench_release::te2_hard_008",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_hard_018",
+    "representative": "rft_faultbench_release::te2_hard_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_hard_020",
+    "representative": "rft_faultbench_release::te2_hard_008",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_hard_022",
+    "representative": "rft_faultbench_release::te2_hard_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_hard_024",
+    "representative": "rft_faultbench_release::te2_hard_008",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_hard_026",
+    "representative": "rft_faultbench_release::te2_hard_006",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_hard_028",
+    "representative": "rft_faultbench_release::te2_hard_008",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_pos_002",
+    "representative": "rft_faultbench_release::te3_pos_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_pos_003",
+    "representative": "rft_faultbench_release::te3_pos_001",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_pos_004",
+    "representative": "rft_faultbench_release::te3_pos_001",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_pos_010",
+    "representative": "rft_faultbench_release::te3_pos_009",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_pos_011",
+    "representative": "rft_faultbench_release::te3_pos_009",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_pos_012",
+    "representative": "rft_faultbench_release::te3_pos_009",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_pos_017",
+    "representative": "rft_faultbench_release::te3_pos_009",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_pos_018",
+    "representative": "rft_faultbench_release::te3_pos_009",
+    "seed": "42"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_pos_019",
+    "representative": "rft_faultbench_release::te3_pos_009",
+    "seed": "13"
+  },
+  {
+    "run_id": "rft_faultbench_release::te3_pos_020",
+    "representative": "rft_faultbench_release::te3_pos_009",
+    "seed": "42"
+  },
+  {
+    "run_id": "trl_toolcalling_early_v2::trlte2_ToolCalling_credit_sign_flip_p75_o2_s404",
+    "representative": "trl_toolcalling_early_v2::trlte2_ToolCalling_credit_sign_flip_p75_o1_s404",
+    "seed": "404"
+  },
+  {
+    "run_id": "trl_toolcalling_early_v2::trlte2_ToolCalling_credit_sign_flip_p25_o2_s505",
+    "representative": "trl_toolcalling_v1::trlt1_ToolCalling_credit_sign_flip_p25_o6_s505",
+    "seed": "505"
+  },
+  {
+    "run_id": "trl_toolcalling_early_v2::trlte2_ToolCalling_credit_sign_flip_p25_o2_s827",
+    "representative": "trl_toolcalling_v1::trlt1_ToolCalling_credit_sign_flip_p25_o11_s827",
+    "seed": "827"
+  }
+]

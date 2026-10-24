@@ -1,0 +1,13 @@
+{
+  "alphas": [
+    0.01,
+    0.02,
+    0.05,
+    0.1
+  ],
+  "selection": "within each outer fold and support budget, maximize RFT-Diag validation cell-macro F1 averaged across support draws; ties choose smallest alpha; apply chosen alpha to all methods",
+  "threshold": "per-framework higher empirical (1-alpha) healthy calibration quantile; strict score > threshold",
+  "validation": "all healthy calibration runs plus one fixed-hash failure per available framework/task cell from previously unused SAME calibration seed groups; calibration normals are also validation negatives, so not an independent calibration-validation split; test seeds remain disjoint",
+  "budget": "original one-shot FIT support unchanged; additional healthy calibration and labeled validation are disclosed and must not be described as strict total one-shot",
+  "limitations": "exploratory benchmark previously inspected; configurations/templates not isolated; target alpha is nominal, empirical quantiles do not guarantee FPR, especially small calibration sets"
+}
